@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amar Azeem & Muhammad Zubair – Wedding Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    audio { display: none; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #2b1055, #000);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+      color: #fff;
+    }
+
+    .stars::before, .stars::after {
+      content: "";
+      position: absolute;
+      width: 200%;
+      height: 200%;
+      background: transparent url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><circle cx="1" cy="1" r="1" fill="white"/></svg>') repeat;
+      animation: sparkle 60s linear infinite;
+      opacity: 0.4;
+    }
+
+    .stars::after {
+      animation-duration: 120s;
+      opacity: 0.2;
+    }
+
+    @keyframes sparkle {
+      from { transform: translateY(0); }
+      to { transform: translateY(-1000px); }
+    }
+
+    .card {
+      position: relative;
+      width: 360px;
+      max-width: 90%;
+      padding: 30px 25px;
+      background: linear-gradient(145deg, rgba(255,215,0,0.15), rgba(255,255,255,0.05));
+      border-radius: 24px;
+      box-shadow: 0 0 40px rgba(255,215,0,0.3);
+      backdrop-filter: blur(10px);
+      animation: float 6s ease-in-out infinite;
+      text-align: center;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .bismillah {
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 48px;
+      margin: 10px 0 5px;
+      background: linear-gradient(90deg, #ffd700, #fff3b0, #ffd700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      opacity: 0;
+      animation: fadeInUp 2s ease forwards 0.5s;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 300;
+      margin: 5px 0 20px;
+      opacity: 0;
+      animation: fadeInUp 2s ease forwards 1s;
+    }
+
+    .event {
+      margin: 18px 0;
+      padding: 15px;
+      border-radius: 16px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.4);
+      opacity: 0;
+      animation: fadeInUp 2s ease forwards 1.5s;
+    }
+
+    .event h3 {
+      margin: 0;
+      font-family: 'Great Vibes', cursive;
+      font-size: 30px;
+      color: #ffd700;
+    }
+
+    .event p {
+      margin: 6px 0 0;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards 2.2s;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .glow {
+      position: absolute;
+      inset: -2px;
+      border-radius: 26px;
+      background: linear-gradient(120deg, transparent, rgba(255,215,0,0.6), transparent);
+      filter: blur(12px);
+      animation: glowMove 4s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes glowMove {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/25/audio_3b7c0b3c38.mp3" type="audio/mpeg">
+  </audio>
+  <div class="stars"></div>
+
+  <div class="card">
+    <div class="glow"></div>
+    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+
+    <h1>Amar Azeem & Muhammad Zubair</h1>
+    <h2>Together with their families, joyfully invite you</h2>
+
+    <div class="event">
+      <h3>Barat</h3>
+      <p>Saturday, 15th<br>Evening<br>A night of love & celebration</p>
+    </div>
+
+    <div class="footer">
+      Your presence will make our celebration truly magical ✨
+    </div>
+  </div>
+</body>
+</html>
